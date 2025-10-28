@@ -13,7 +13,7 @@ This Expo project implements the React Native take-home assessment requirements:
 1. Unzip
 2. `cd rn_places_assessment_final`
 3. `npm install` or `yarn`
-4. Replace `AIzaSyExample1234567890fakeKey` in `app.json` with your Google API key (Places & Maps enabled)
+4. Replace `AIzaSyCRDbwTqPTADKEoPr307_7XKvjolTWKs_c` in `app.json` with your Google API key (Places & Maps enabled)
 5. `expo start`
 
 ## Notes
